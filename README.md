@@ -10,4 +10,4 @@ Data-files and results: which contains all the data required to perform the anal
 Python: contains the Python code to reproduce all analyses
 
 ## Acknowledgments & Credits
-* Inspired by [Data Professor's Python Code Repository](https://github.com/dataprofessor/code/tree/master/python) by [@dataprofessor](https://github.com/dataprofessor) (Chanin Nantasenamat).
+* Based on code from [Data Professor's Python Code Repository](https://github.com/dataprofessor/code/tree/master/python) by [@dataprofessor](https://github.com/dataprofessor) (Chanin Nantasenamat).
